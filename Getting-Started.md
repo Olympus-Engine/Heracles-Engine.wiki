@@ -1,6 +1,6 @@
 # Getting started
 
-Heracles needs Java 21 or later. Run the wrapper from the repository root. [Gradle build](https://github.com/Olympus-Engine/Heracles-Engine/blob/67c823fcf1f9aab80160b9777d929a7eda92b3d3/build.gradle)
+Heracles needs Java 21 or later. Run the wrapper from the repository root. [Gradle build](https://github.com/Olympus-Engine/Heracles-Engine/blob/1cb4cbbb32c23463dc2ed015a1c3b7d31cc2920b/build.gradle)
 
 ```powershell
 .\gradlew.bat build :examples:runLifecycle :examples:run generateTrialBundle -PjavaVersion=21
@@ -10,7 +10,7 @@ On Linux or macOS, use `./gradlew` in place of `.\gradlew.bat`. Use `-PjavaVersi
 
 ## Test in your project
 
-`generateTrialBundle` creates `build/libs/Heracles-Engine-2.0.0-rc.2-trial.zip`. Unzip it as a local Maven-layout repository. In a separate Gradle project, specify the extracted root. Maven Central resolves the ClassGraph runtime dependency.
+`generateTrialBundle` creates `build/libs/Heracles-Engine-2.0.0-trial.zip`. Unzip it as a local Maven-layout repository. In a separate Gradle project, specify the extracted root. Maven Central resolves the ClassGraph runtime dependency.
 
 ```groovy
 repositories {
@@ -19,7 +19,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'fr.olympus-engine:Heracles-Engine:2.0.0-rc.2'
+    implementation 'fr.olympus-engine:Heracles-Engine:2.0.0'
 }
 
 java {
@@ -27,7 +27,7 @@ java {
 }
 ```
 
-An extracted repository starts with `fr/olympus-engine/Heracles-Engine/2.0.0-rc.2/`. If using the JAR directly, put `io.github.classgraph:classgraph:4.8.184` on the runtime classpath. Source and Javadoc JARs are bundled alongside the binaries. The historical Central release uses `fr.olympus-engine:Heracles-Engine:1.2.0`. [Historical Maven listing](https://mvnrepository.com/artifact/fr.olympus-engine/Heracles-Engine/1.2.0)
+An extracted repository starts with `fr/olympus-engine/Heracles-Engine/2.0.0/`. If using the JAR directly, put `io.github.classgraph:classgraph:4.8.184` on the runtime classpath. Source and Javadoc JARs are bundled alongside the binaries. The historical Central release uses `fr.olympus-engine:Heracles-Engine:1.2.0`. [Historical Maven listing](https://mvnrepository.com/artifact/fr.olympus-engine/Heracles-Engine/1.2.0)
 
 ## Create an entity and read its statistics
 
@@ -58,4 +58,4 @@ class Game {
 
 Create one context per independent simulation. Cache its keys after `freeze()`. Retain the same `Statable` instance while an entity is attached. For an entity with several starting statistics, put the keys in a profile and supply its ID to `attach`. [Entity lifecycle and profiles](Definitions-and-Profiles)
 
-The runnable lifecycle example shows a snapshot restored into a separate world with a different clock. The Olympus example shows all four integration boundaries. [Lifecycle example source](https://github.com/Olympus-Engine/Heracles-Engine/blob/67c823fcf1f9aab80160b9777d929a7eda92b3d3/examples/src/main/java/fr/olympus/heracles/examples/LifecycleExample.java) · [Olympus example source](https://github.com/Olympus-Engine/Heracles-Engine/blob/67c823fcf1f9aab80160b9777d929a7eda92b3d3/examples/src/main/java/fr/olympus/heracles/examples/OlympusIntegration.java)
+The runnable lifecycle example shows a snapshot restored into a separate world with a different clock. The Olympus example shows all four integration boundaries. [Lifecycle example source](https://github.com/Olympus-Engine/Heracles-Engine/blob/1cb4cbbb32c23463dc2ed015a1c3b7d31cc2920b/examples/src/main/java/fr/olympus/heracles/examples/LifecycleExample.java) · [Olympus example source](https://github.com/Olympus-Engine/Heracles-Engine/blob/1cb4cbbb32c23463dc2ed015a1c3b7d31cc2920b/examples/src/main/java/fr/olympus/heracles/examples/OlympusIntegration.java)

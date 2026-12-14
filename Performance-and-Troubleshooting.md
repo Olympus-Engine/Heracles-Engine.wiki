@@ -1,6 +1,6 @@
 # Performance and troubleshooting
 
-The performance report includes raw JMH JSON, comparisons by phase and scenario, and distribution detail for sampled latency. Open the HTML locally. Compare identical units and scenarios, and check JVM, forks, iterations, machine load and allocation figures. Results with large overlapping intervals require cautious interpretation. [Benchmark report](https://github.com/Olympus-Engine/Heracles-Engine/blob/67c823fcf1f9aab80160b9777d929a7eda92b3d3/docs/benchmarks/index.html) · [Reproduction commands](https://github.com/Olympus-Engine/Heracles-Engine/blob/67c823fcf1f9aab80160b9777d929a7eda92b3d3/docs/benchmarks/README.md)
+The performance report includes raw JMH JSON, comparisons by phase and scenario, and distribution detail for sampled latency. Open the HTML locally. Compare identical units and scenarios, and check JVM, forks, iterations, machine load and allocation figures. Results with large overlapping intervals require cautious interpretation. [Benchmark report](https://github.com/Olympus-Engine/Heracles-Engine/blob/1cb4cbbb32c23463dc2ed015a1c3b7d31cc2920b/docs/benchmarks/index.html) · [Reproduction commands](https://github.com/Olympus-Engine/Heracles-Engine/blob/1cb4cbbb32c23463dc2ed015a1c3b7d31cc2920b/docs/benchmarks/README.md)
 
 ```powershell
 .\gradlew.bat :benchmarks:run -PjavaVersion=21 --args="IndexedBenchmarks.readKey -f 2 -wi 3 -i 5 -prof gc"
@@ -19,4 +19,4 @@ Cache typed keys and handles on the owning world. Read primitive values directly
 | Snapshot restore rejects a custom value | Register the matching statistic and codec ID before freeze and validate the payload version. |
 | A delta cannot apply | Verify the receiver's most recent cursor and generation. If lost, request a full image. |
 
-The optimization backlog distinguishes measured hotspots from candidates that need an isolated experiment. [Optimization proposals](https://github.com/Olympus-Engine/Heracles-Engine/blob/67c823fcf1f9aab80160b9777d929a7eda92b3d3/docs/optimization-backlog.md)
+The optimization backlog distinguishes measured hotspots from candidates that need an isolated experiment. [Optimization proposals](https://github.com/Olympus-Engine/Heracles-Engine/blob/1cb4cbbb32c23463dc2ed015a1c3b7d31cc2920b/docs/optimization-backlog.md)

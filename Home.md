@@ -2,7 +2,7 @@
 
 Heracles is a Java statistics engine for simulation and games. It stores typed values per entity, applies modifiers, runs dependency calculations and resources, advances effects on simulation time, and produces immutable snapshots. Each `HeraclesContext` owns its registry and its entity state.
 
-**Current test candidate** is `2.0.0-rc.2`, built for Java 21 and tested with Java 21 and 25. Maven Central hosts the older `1.2.0` release. Use the local trial bundle to test 2.0.
+**Current source version** is `2.0.0`, built for Java 21. Use the local bundle to test it before it becomes available from Maven Central.
 
 | Start here | What you will find |
 | --- | --- |
@@ -17,4 +17,4 @@ Heracles is a Java statistics engine for simulation and games. It stores typed v
 | [Benchmarks and troubleshooting](Performance-and-Troubleshooting) | Reproduce measurements and diagnose integration problems |
 | [Maintainer guide](Maintaining-the-Wiki) | Wiki synchronization and release candidate checks |
 
-This project is distributed under [Apache License 2.0](https://github.com/Olympus-Engine/Heracles-Engine/blob/67c823fcf1f9aab80160b9777d929a7eda92b3d3/LICENSE).
+This project is distributed under [Apache License 2.0](https://github.com/Olympus-Engine/Heracles-Engine/blob/1cb4cbbb32c23463dc2ed015a1c3b7d31cc2920b/LICENSE).

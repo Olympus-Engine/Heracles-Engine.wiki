@@ -28,4 +28,4 @@ Freeze the registry before attaching entities. Legacy creation can implicitly fr
 4. Switch gameplay reads and writes to the typed context. Wire detach into the factory or removal path. Use snapshots to persist modern values.
 5. Keep older code using `HeraclesData` only for definitions that still use legacy objects. Those objects can expose mutable application state and require explicit application migration before capture. The compatibility facade does not synthesize objects for primitive statistics.
 
-Where a world stores numbers from other Olympus engines, migrate one category at a time and route debit or modifier operations to a single owner. [Olympus integration](Olympus-Integration) · [Changelog](https://github.com/Olympus-Engine/Heracles-Engine/blob/67c823fcf1f9aab80160b9777d929a7eda92b3d3/CHANGELOG.md)
+Where a world stores numbers from other Olympus engines, migrate one category at a time and route debit or modifier operations to a single owner. [Olympus integration](Olympus-Integration) · [Changelog](https://github.com/Olympus-Engine/Heracles-Engine/blob/1cb4cbbb32c23463dc2ed015a1c3b7d31cc2920b/CHANGELOG.md)

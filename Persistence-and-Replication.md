@@ -18,7 +18,7 @@ Register `StatisticCodec<T>` for each custom key before freezing. Use a stable, 
 
 ## HERC v1 envelope
 
-HERC starts with ASCII magic, a u16 version, u16 flags, and a bounded entity count. Values use public string keys, type tags, lengths and payloads. All integers and floating-point values are big-endian. Strings use standard UTF-8. Limits include 64 MiB per binary message, 4,096 bytes per text field and 1 MiB per framed payload. Unknown flags, versions, duplicate IDs, malformed UTF-8, and truncated lengths are rejected. [Full binary layout](https://github.com/Olympus-Engine/Heracles-Engine/blob/67c823fcf1f9aab80160b9777d929a7eda92b3d3/docs/phase-8.md)
+HERC starts with ASCII magic, a u16 version, u16 flags, and a bounded entity count. Values use public string keys, type tags, lengths and payloads. All integers and floating-point values are big-endian. Strings use standard UTF-8. Limits include 64 MiB per binary message, 4,096 bytes per text field and 1 MiB per framed payload. Unknown flags, versions, duplicate IDs, malformed UTF-8, and truncated lengths are rejected. [Full binary layout](https://github.com/Olympus-Engine/Heracles-Engine/blob/1cb4cbbb32c23463dc2ed015a1c3b7d31cc2920b/docs/phase-8.md)
 
 ## Incremental state
 
@@ -34,4 +34,4 @@ acknowledged = target.snapshots().apply(owner, acknowledged, next);
 
 Track one acknowledged cursor per receiver and owner. Update it only after successful application. Asking with a null cursor requests a full image. Subsequent deltas include the changed values, explicit tombstones, profiles, and modifiers. If the entity detached, a reader with its cursor receives a removal record. Reusing the same UUID in a new attachment changes generation and sends a full image. A cursor for another owner or an incremental update with the wrong base is rejected. Lost synchronization requires a new full image. Run application on the destination's owner thread and keep authoritative changes on the source.
 
-The HERC v1 codec handles full snapshots. Choose a wire representation and transport for delta records in the application. Heracles does not manage packet delivery, ordering, retransmission, encryption, or disk durability. [Snapshot and replication tests](https://github.com/Olympus-Engine/Heracles-Engine/blob/67c823fcf1f9aab80160b9777d929a7eda92b3d3/src/test/java/fr/olympus/heracles/SnapshotTest.java)
+The HERC v1 codec handles full snapshots. Choose a wire representation and transport for delta records in the application. Heracles does not manage packet delivery, ordering, retransmission, encryption, or disk durability. [Snapshot and replication tests](https://github.com/Olympus-Engine/Heracles-Engine/blob/1cb4cbbb32c23463dc2ed015a1c3b7d31cc2920b/src/test/java/fr/olympus/heracles/SnapshotTest.java)

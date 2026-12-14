@@ -1,6 +1,6 @@
 # Olympus integration
 
-Keep Heracles as the owner of the statistics and resources you migrate. The other engines provide entity identity, spell costs, skills, or manufacturing. The integration example uses adapters in the consumer project and can run without installing the other engines. [Runnable example](https://github.com/Olympus-Engine/Heracles-Engine/blob/67c823fcf1f9aab80160b9777d929a7eda92b3d3/examples/src/main/java/fr/olympus/heracles/examples/OlympusIntegration.java) · [API versions checked](https://github.com/Olympus-Engine/Heracles-Engine/blob/67c823fcf1f9aab80160b9777d929a7eda92b3d3/docs/phase-9.md)
+Keep Heracles as the owner of the statistics and resources you migrate. The other engines provide entity identity, spell costs, skills, or manufacturing. The integration example uses adapters in the consumer project and can run without installing the other engines. [Runnable example](https://github.com/Olympus-Engine/Heracles-Engine/blob/1cb4cbbb32c23463dc2ed015a1c3b7d31cc2920b/examples/src/main/java/fr/olympus/heracles/examples/OlympusIntegration.java) · [API versions checked](https://github.com/Olympus-Engine/Heracles-Engine/blob/1cb4cbbb32c23463dc2ed015a1c3b7d31cc2920b/docs/phase-9.md)
 
 ## Prometheus entities
 
